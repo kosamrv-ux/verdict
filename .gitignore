@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# data/reviews.csv and models/model.joblib are committed on purpose so the
+# demo runs straight from a clone.
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
